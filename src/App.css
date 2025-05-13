@@ -1,0 +1,112 @@
+
+@import url('https://fonts.google.com/specimen/Nunito+Sans?query=Nunito+Sans');
+
+
+/*page inicio*/
+.pageInicio{
+  background-color: #272744;  
+  margin:0;
+  padding: 0;
+}
+
+.pageInicio h2{ 
+  color: white;
+  font-size: 40px;
+
+}
+
+.pageInicio h1{
+  font-family: Nunito+Sans 'Times New Roman', Times, serif;
+  color: white;
+}
+
+/*nav bar*/ 
+.navbarStyle{
+  border: 4px outset #6666cc;
+  border-radius: 5px;  
+}
+
+/*colores*/
+
+.colores{
+  background-color: #272744;  
+}
+
+.h1Colores{
+  color: white;
+
+}
+
+
+.azul{
+  height: 150px;
+  width: 150px;
+  background-color: blue;
+  border: 4px outset #6666cc;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+
+.azul:hover {
+  background-color: blue;/* color un poco más claro */
+  transform: scale(1.1); /* aumenta tamaño al 110% */
+  border-color: #4444aa; /* cambia color del borde */
+}
+
+
+
+.verde {
+  height: 150px;
+  width: 150px;
+  background-color: rgb(32, 131, 5);
+  border: 4px outset #6666cc;
+  border-radius: 5px;
+  transition: all 0.3s ease; /* transición suave para todos los cambios */
+}
+
+.verde:hover {
+  background-color: rgb(50, 180, 10); /* color un poco más claro */
+  transform: scale(1.1); /* aumenta tamaño al 110% */
+  border-color: #4444aa; /* cambia color del borde */
+}
+
+
+
+.roja{
+  height: 150px;
+  width: 150px;
+  background-color: rgb(234, 0, 12);
+  border: 4px outset #6666cc;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.roja:hover {
+  background-color: rgb(234, 0, 12); /* color un poco más claro */
+  transform: scale(1.1); /* aumenta tamaño al 110% */
+  border-color: #4444aa; /* cambia color del borde */
+}
+
+
+
+
+
+
+.answersBox{
+  height: 25vh;
+  font-weight: bolder;
+  color:white;
+}
+
+
+
+
+/*footer*/
+
+.imageGmail{
+  height: 2.5em;
+}
+
+
+
