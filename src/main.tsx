@@ -8,7 +8,7 @@ import '../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js'
 
 createRoot(document.getElementById('root')!).render(
 
-  <BrowserRouter>
+  <BrowserRouter basename="/proyectChildren/">
     <React.StrictMode>
     <App />
     </React.StrictMode>

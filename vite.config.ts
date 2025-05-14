@@ -5,7 +5,7 @@ import react from '@vitejs/plugin-react-swc'
 
 export default defineConfig({
 
- base: '/proyectoInfantil/',
+ base: '/proyectChildren//',
  plugins: [react()],
 })
 
