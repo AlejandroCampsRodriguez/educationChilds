@@ -9,41 +9,41 @@ import {ButtonReload }from '../Components/ButtonReload';
 
 
 function Colores() {  
-const [verde, setVerde]= useState<string>('')
-const [roja, setRojo]= useState<string> ('')
-const [azul, setAzul]= useState <string> ('')
+const [green, setGreen]= useState<string>('')
+const [red, setRed]= useState<string> ('')
+const [blue, setBlue]= useState <string> ('')
 
 
 const handleClick = (color:string) => {
-if (color === 'azul') {
-  setAzul('Correct answer'); 
-  if (verde === 'Incorrect answer' ) {  
-    setVerde('');  
-    setAzul('Correct answer');   
-  }   if (roja === 'Incorrect answer' ){
-    setRojo('')
-    setAzul('Correct answer');  
+if (color === 'blue') {
+  setBlue('Correct answer'); 
+  if (green === 'Incorrect answer' ) {  
+    setGreen('');  
+    setBlue('Correct answer');   
+  }   if (red === 'Incorrect answer' ){
+    setRed('')
+    setBlue('Correct answer');  
   }  
 } 
 
-if (color === 'verde') {
-  setVerde('Incorrect answer');  
-  if (azul === 'Correct answer' ) {  
-    setAzul(''); 
-    setVerde('Incorrect answer');   
-  }   if (roja === 'Incorrect answer' ){
-    setRojo('')
-    setVerde('Incorrect answer');  
+if (color === 'green') {
+  setGreen('Incorrect answer');  
+  if (blue === 'Correct answer' ) {  
+    setBlue(''); 
+    setGreen('Incorrect answer');   
+  }   if (red === 'Incorrect answer' ){
+    setRed('')
+    setGreen('Incorrect answer');  
   }  
 }
-if (color === 'roja') {
-  setRojo('Incorrect answer'); 
-  if (azul ===  'Correct answer' ) {  
-    setAzul(''); 
-    setRojo('Incorrect answer');   
-  }   if (verde === 'Incorrect answer' ){
-    setVerde('')
-    setRojo('Incorrect answer');  
+if (color === 'red') {
+  setRed('Incorrect answer'); 
+  if (blue ===  'Correct answer' ) {  
+    setBlue(''); 
+    setRed('Incorrect answer');   
+  }   if (green === 'Incorrect answer' ){
+    setGreen('')
+    setRed('Incorrect answer');  
   }  
 }
 console.log(color)
@@ -51,7 +51,7 @@ console.log(color)
 
   return (  
     <>  
-    <div className="container-fluid colores"> 
+    <div className="container-fluid colores-figuras"> 
 <div className="row ">
   <div className="col-12">   
   <h1 className='h1Colores text-center mb-0'> 
@@ -65,18 +65,18 @@ console.log(color)
 <div className="col-md d-flex justify-content-around  align-content-center flex-wrap">
          {/* Cajas */}
         <Caja_B_V
-        className='azul'
-        onClick={() => handleClick('azul')}
+        className='blue'
+        onClick={() => handleClick('blue')}
         />
 
         <Caja_B_V
-        className='verde'
-        onClick={() => handleClick('verde')}
+        className='green'
+        onClick={() => handleClick('green')}
         />
 
         <Caja_B_V
-        className='roja'
-        onClick={() => handleClick('roja')}
+        className='red'
+        onClick={() => handleClick('red')}
         />       
        </div>
      </div>  
@@ -85,11 +85,11 @@ console.log(color)
 <div className="col-12">
   <div className="d-flex justify-content-center align-items-center align-content-center
   answersBox">
-  {azul ||verde || roja }
+  {blue ||green || red }
+</div>
 </div>
 </div>
 
-</div>
 <div className="row">
   <div className="col-12">
     <div className="botonReinicio d-flex justify-content-center mb-5">

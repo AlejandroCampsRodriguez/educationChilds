@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Page Not Found</title>
+  <script>
+    // Single Page Apps for GitHub Pages
+    // MIT License
+    // This script handles redirects for 404 errors with SPA routing
+    
+    // la ruta de la aplicacion
+    const basePath = '/proyectChildren/';
+    
+    // Get the current URL path, window.location es un objeto en JavaScript que representa la URL actual del navegador.
+    //la ruta actual de la aplicacion
+    const path = window.location.pathname;//pathname es una propiedad de ese objeto que contiene la parte de la URL que corresponde a la ruta, es decir, todo lo que viene después del dominio y antes de cualquier query string o fragmento.Por lo que Es la ruta actual de la aplicacion
+    
+    // Extract the part of the path after the base path,
+    let redirectPath = '';
+    if (path.indexOf(basePath) === 0) {//pathname es una propiedad de ese objeto que contiene la parte de la URL que corresponde a la ruta, es decir, todo lo que viene después del dominio y antes de cualquier query string o fragmento."¿La ruta actual comienza exactamente con la ruta base de mi aplicación?"
+      redirectPath = path.substr(basePath.length);
+    } else {
+      redirectPath = path;
+    }
+    
+    // Store the path for later use
+    sessionStorage.setItem('spa_redirect', redirectPath);
+    
+    // Redirect to the index.html with the correct base path
+    window.location.href = basePath;
+  </script>
+</head>
+<body>
+  <h1>Redirecting...</h1>
+  <p>If you are not redirected automatically, <a href="/proyectChildren/">click here</a>.</p>
+</body>
+</html>
+

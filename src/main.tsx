@@ -1,16 +1,40 @@
-import React from 'react'
+import React, { useEffect } from 'react'
 import { createRoot } from 'react-dom/client'
-import { BrowserRouter } from 'react-router-dom';
+import { BrowserRouter, useNavigate } from 'react-router-dom';
 import './index.css'
 import App from './App.tsx'
 import '../node_modules/bootstrap/dist/css/bootstrap.min.css'
 import '../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js'
 
-createRoot(document.getElementById('root')!).render(
+// Component to handle redirect from sessionStorage
+const RedirectHandler = () => {
+  const navigate = useNavigate();
+  
+  useEffect(() => {
+    // Check if we have a redirect path in sessionStorage
+    const redirectPath = sessionStorage.getItem('spa_redirect');
+    if (redirectPath) {
+      // Remove the item from sessionStorage
+      sessionStorage.removeItem('spa_redirect');
+      // Navigate to the saved path
+      navigate(redirectPath, { replace: true });
+    }
+  }, [navigate]);
 
-  <BrowserRouter basename="/proyectChildren/">
+  return null; // This component doesn't render anything
+};
+
+const AppWithRedirect = () => {
+  return (
     <React.StrictMode>
-    <App />
+      <RedirectHandler />
+      <App />
     </React.StrictMode>
-  </BrowserRouter >
+  );
+};
+
+createRoot(document.getElementById('root')!).render(
+  <BrowserRouter basename="/proyectChildren/">
+    <AppWithRedirect />
+  </BrowserRouter>
 )
